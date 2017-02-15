@@ -4,3 +4,4 @@ This wiki tracks specs that depend on the Infra Standard. It is not necessarily 
 - [The HTML Standard](http://html.spec.whatwg.org/multipage/)
 - [The URL Standard](https://url.spec.whatwg.org/)
 - [The Encoding Standard](https://encoding.spec.whatwg.org/)
+- [The Fetch Standard](https://fetch.spec.whatwg.org/)
