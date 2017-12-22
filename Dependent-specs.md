@@ -7,3 +7,4 @@ This wiki tracks specs that depend on the Infra Standard. It is not necessarily 
 - [The HTML Standard](http://html.spec.whatwg.org/multipage/)
 - [The MIME Sniffing Standard](https://mimesniff.spec.whatwg.org/)
 - [The URL Standard](https://url.spec.whatwg.org/)
+- [The WebDriver Standard](https://w3c.github.io/webdriver/webdriver-spec.html)
